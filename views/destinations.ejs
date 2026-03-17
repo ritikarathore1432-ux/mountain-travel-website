@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mountain Destinations</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Mountain Destinations</h1>
+</header>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/destinations">Destinations</a>
+    <a href="/packages.html">Packages</a>
+    <a href="/booking.html">Booking</a>
+    <a href="/contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Top Mountain Destinations</h2>
+    <% if (destinations.length === 0) { %>
+        <p>No destinations found. Add images to <code>public/images/destinations</code>.</p>
+    <% } %>
+    <% destinations.forEach(function(dest) { %>
+        <div class="card">
+            <img src="<%= dest.image %>" alt="<%= dest.name %>" class="card-img">
+            <h3><%= dest.name %></h3>
+        </div>
+    <% }); %>
+</div>
+
+</body>
+</html>

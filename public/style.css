@@ -1,0 +1,258 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#0b3d91;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+nav{
+background:#222;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:orange;
+}
+
+.hero{
+background:url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+height:400px;
+background-size:cover;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:40px;
+}
+
+.container{
+padding:40px;
+text-align:center;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    display: inline-block;
+    width: 280px; /* fixed width for consistency */
+    height: 320px; /* fixed height to align cards */
+    box-shadow: 0px 0px 10px gray;
+    border-radius: 8px;
+    overflow: hidden;
+    vertical-align: top;
+}
+
+.card-img {
+    width: 100%;
+    height: 160px; /* fixed height ensures all images equal size */
+    object-fit: cover;
+    display: block;
+    margin: 0 0 15px 0;
+}
+
+button{
+padding:10px 20px;
+background:green;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+}
+/* collapsed duplicate image rule, .card-img covers this */
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f2f2f2;
+}
+
+header{
+background:#2c3e50;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#34495e;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+}
+
+nav a:hover{
+color:#f1c40f;
+}
+
+.hero{
+background:url('image/Manali_in_June.webp');
+background-size:cover;
+height:350px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+font-weight:bold;
+}
+
+.container{
+padding:40px;
+text-align:center;
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+width:300px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px;
+}
+
+.card p{
+padding:0 15px 15px 15px;
+}
+
+.price{
+color:green;
+font-weight:bold;
+font-size:18px;
+}
+
+button{
+background:#3498db;
+border:none;
+color:white;
+padding:10px 20px;
+margin-bottom:15px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#2980b9;
+}
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+body{
+margin:0;
+font-family:Arial, sans-serif;
+}
+
+/* NAVIGATION BAR */
+
+nav{
+background:rgba(0,0,0,0.7);
+padding:15px;
+text-align:center;
+position:fixed;
+width:100%;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-size:18px;
+font-weight:bold;
+}
+
+/* HERO BACKGROUND IMAGE */
+
+.hero{
+height:100vh;
+background-image:url("https://images.unsplash.com/photo-1469474968028-56623f02e42e");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+/* HERO TEXT */
+
+.hero h1{
+color:white;
+font-size:70px;
+font-weight:bold;
+text-shadow:3px 3px 10px black;
+}
+
+/* CONTENT SECTION */
+
+.container{
+padding:60px;
+text-align:center;
+}
+
+.card{
+background:#f4f4f4;
+padding:20px;
+margin:20px auto;
+width:60%;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+body{
+margin:0;
+padding:0;
+font-family:Arial, sans-serif;
+
+background-image:url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+}

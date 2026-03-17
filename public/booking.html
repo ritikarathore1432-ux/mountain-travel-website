@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Booking</title>
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+  emailjs.init("rZrM164FHWTcVxvxw"); // Your EmailJS user ID
+})();
+
+function sendBooking(event){
+  event.preventDefault();
+
+  emailjs.sendForm("service_2p9j99n","template_t907ddm",event.target)
+    .then(function(){
+      // Email sent successfully → redirect to Thank You page
+      window.location.href = "thankyou.html";
+    })
+    .catch(function(error){
+      console.log(error);
+      alert("Email failed. Please try again.");
+    });
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Book Your Trip</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="packages.html">Packages</a>
+<a href="booking.html">Booking</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<form onsubmit="sendBooking(event)">
+
+<input type="text" name="name" placeholder="Your Name" required><br><br>
+
+<input type="text" name="place" placeholder="Destination" required><br><br>
+
+<input type="number" name="persons" placeholder="Persons" required><br><br>
+
+<input type="email" name="email" placeholder="Your Email" required><br><br>
+
+<button type="submit">Book Now</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

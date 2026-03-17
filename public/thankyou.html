@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Thank You</title>
+
+<style>
+/* Body styling */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container for content */
+.container {
+  background: white;
+  padding: 50px;
+  border-radius: 15px;
+  text-align: center;
+  width: 420px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  animation: fadeIn 1.5s ease;
+}
+
+/* Heading */
+h1 {
+  color: #2ecc71;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+/* Paragraph text */
+p {
+  color: #555;
+  font-size: 18px;
+}
+
+/* Animated tick icon */
+.icon {
+  font-size: 70px;
+  color: #2ecc71;
+  animation: bounce 1.5s infinite;
+}
+
+/* Back to home button */
+button {
+  margin-top: 25px;
+  padding: 12px 25px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #008cff;
+  transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="icon">✔</div>
+  <h1>Thank You!</h1>
+  <p>Thank you for booking with us.</p>
+  <p>We will contact you soon regarding your trip.</p>
+  <button onclick="goHome()">Back to Home</button>
+</div>
+
+<script>
+function goHome() {
+  window.location.href = "index.html"; // Redirect to home page
+}
+</script>
+
+</body>
+</html>
